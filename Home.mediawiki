@@ -1,3 +1,5 @@
 Main page
 
 Wonder if templates work...
+
+{{a}}
