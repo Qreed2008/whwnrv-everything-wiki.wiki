@@ -1,0 +1,42 @@
+<infobox>
+  <title source="title1">
+    <default>{{PAGENAME}}</default>
+  </title>
+  <image source="image1">
+    <caption source="caption1"/>
+  </image>
+  <image source="image2">
+    <caption source="caption2"/>
+  </image>
+  <data source="created_by">
+    <label>Created by</label>
+  </data>
+  <data source="release">
+    <label>Release</label>
+  </data>
+</infobox>
+<noinclude>
+Example usage:
+<pre>
+{{A Concept Infobox
+
+  | title1=Example
+
+  | image1=Example
+
+  | caption1=Example
+
+  | image2=Example
+
+  | caption2=Example
+
+  | created_by=Example
+
+  | release=Example
+
+}}
+</pre>
+<templatedata>
+{"params":{"title1":{"suggested":true},"image1":{"suggested":true},"caption1":{"suggested":true},"image2":{"suggested":true},"caption2":{"suggested":true},"created_by":{"suggested":true},"release":{"suggested":true}},"sets":[],"maps":{}}
+</templatedata>
+</noinclude>
