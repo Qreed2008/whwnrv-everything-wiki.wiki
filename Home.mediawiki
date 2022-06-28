@@ -1,5 +1,3 @@
 Main page
 
-Wonder if templates work...
-
-{{a}}
+Wonder if templates work... (nope)
